@@ -1,5 +1,5 @@
 const mineflayer = require('mineflayer');
-
+npm install
 const bot = mineflayer.createBot({
   host: ' theoutpost1-zxUc.aternos.me:43065', // without port (ex: play.aternos.me)
   port: 25565, // Default Minecraft port
