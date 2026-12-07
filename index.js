@@ -1,7 +1,7 @@
 const mineflayer = require('mineflayer');
 
 const bot = mineflayer.createBot({
-  host: 'YOUR_SERVER_IP', // without port (ex: play.aternos.me)
+  host: ' theoutpost1-zxUc.aternos.me:43065', // without port (ex: play.aternos.me)
   port: 25565, // Default Minecraft port
   username: 'AFK_Bot' // Bot username
 });
